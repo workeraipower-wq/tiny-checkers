@@ -50,7 +50,7 @@ def ap(P,sd,mv,cp):
  return Q
 def sr(P,sd,qu,d,a,b,pl):
  N[0]+=1
- if N[0]>16000:raise X
+ if N[0]>20000:raise X
  if qu>=40:return 0
  ky=P[0]|P[1]<<32|P[2]<<64|P[3]<<96|sd<<128
  te=T.get(ky)
